@@ -1,0 +1,31 @@
+@mixin btns {
+    display: flex;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+@mixin section-layout {
+    display: grid;
+    grid-template-columns: minmax(20px, 0.5fr) minmax(auto, 1200px) minmax(20px, 0.5fr);
+
+    >* {
+        grid-column: 2;
+
+    }
+
+    justify-content: center;
+    align-content: center;
+
+}
+
+@mixin circle-img($size) {
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    object-fit: cover;
+}

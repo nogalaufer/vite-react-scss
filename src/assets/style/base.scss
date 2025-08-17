@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: $main-font;
+    width: 100vw;
+    height: 100vh;
+    
+}
+
+h1 {
+    font-weight: 700;
+}
+
+a {
+    font-weight: 400;
+    text-decoration: none;
+    color: inherit;
+}
+
+p {
+    font-weight: 400;
+}
+
+button {
+    @include btns;
+    font-family: $main-font ;
+    font-weight: 500;
+
+    all: unset;
+    cursor: pointer;
+}
